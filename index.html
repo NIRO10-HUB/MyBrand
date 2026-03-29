@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="MyBrand - منصة تصميم الملابس ثلاثية الأبعاد مجانًا" />
+  <title>MyBrand – Design Your Style</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ========== PRELOADER ========== -->
+  <div id="preloader">
+    <div class="loader-inner">
+      <svg class="loader-logo" viewBox="0 0 80 80" fill="none">
+        <circle cx="40" cy="40" r="35" stroke="var(--accent)" stroke-width="3" stroke-dasharray="220" stroke-dashoffset="220">
+          <animate attributeName="stroke-dashoffset" from="220" to="0" dur="1.2s" fill="freeze" />
+        </circle>
+        <text x="50%" y="54%" dominant-baseline="middle" text-anchor="middle" fill="var(--accent)" font-size="18" font-family="Space Mono" font-weight="700">MB</text>
+      </svg>
+      <p class="loader-text">جارٍ التحميل…</p>
+    </div>
+  </div>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#" class="logo">
+        <span class="logo-icon">MB</span>
+        <span class="logo-text">MyBrand</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hero" class="nav-link active">الرئيسية</a></li>
+        <li><a href="#features" class="nav-link">المميزات</a></li>
+        <li><a href="#designer" class="nav-link">المصمم</a></li>
+        <li><a href="#gallery" class="nav-link">المعرض</a></li>
+        <li><a href="#pricing" class="nav-link">الأسعار</a></li>
+        <li><a href="#contact" class="nav-link">تواصل</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="تبديل الوضع">
+          <span class="theme-icon sun">☀️</span>
+          <span class="theme-icon moon">🌙</span>
+        </button>
+        <a href="#designer" class="btn-primary">ابدأ مجانًا</a>
+        <button class="hamburger" id="hamburger" aria-label="القائمة">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <section id="hero" class="hero">
+    <div class="hero-bg">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+      <div class="blob blob-3"></div>
+      <div class="grid-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <div class="badge-pill">✨ مجاني 100% — لا بطاقة ائتمان</div>
+      <h1 class="hero-title">
+        صمّم ملابسك<br />
+        <span class="gradient-text">بتقنية ثلاثية الأبعاد</span>
+      </h1>
+      <p class="hero-sub">
+        منصة MyBrand تمنحك أدوات احترافية لتصميم الملابس ورؤيتها ثلاثية الأبعاد — 
+        مجانًا وبدون تحميل أي برنامج.
+      </p>
+      <div class="hero-btns">
+        <a href="#designer" class="btn-primary btn-lg ripple">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5,3 19,12 5,21"/></svg>
+          ابدأ التصميم الآن
+        </a>
+        <a href="#gallery" class="btn-ghost btn-lg">استعرض الأعمال</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <span class="stat-number" data-target="50000">0</span>
+          <span class="stat-plus">+</span>
+          <span class="stat-label">مصمم</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="200">0</span>
+          <span class="stat-plus">+</span>
+          <span class="stat-label">قالب جاهز</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="100">0</span>
+          <span class="stat-plus">%</span>
+          <span class="stat-label">مجاني</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="tshirt-3d" id="tshirt3d">
+        <div class="tshirt-card">
+          <div class="tshirt-face front">
+            <svg class="shirt-svg" viewBox="0 0 200 220" fill="none">
+              <path d="M60,10 L20,50 L45,60 L45,200 L155,200 L155,60 L180,50 L140,10 L115,30 C110,38 90,38 85,30 Z" fill="var(--shirt-color)" stroke="var(--accent)" stroke-width="1.5"/>
+              <text x="100" y="125" text-anchor="middle" fill="var(--accent)" font-size="22" font-family="Cairo" font-weight="700">MyBrand</text>
+            </svg>
+          </div>
+        </div>
+        <!-- color picker -->
+        <div class="color-picker-row">
+          <button class="cp-btn" style="--c:#FF6B6B" data-color="#FF6B6B" title="أحمر"></button>
+          <button class="cp-btn active" style="--c:#6C63FF" data-color="#6C63FF" title="بنفسجي"></button>
+          <button class="cp-btn" style="--c:#43E97B" data-color="#43E97B" title="أخضر"></button>
+          <button class="cp-btn" style="--c:#FFD93D" data-color="#FFD93D" title="ذهبي"></button>
+          <button class="cp-btn" style="--c:#0A0A0A" data-color="#0A0A0A" title="أسود"></button>
+          <button class="cp-btn" style="--c:#FFFFFF" data-color="#FFFFFF" title="أبيض"></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== MARQUEE ========== -->
+  <div class="marquee-wrapper">
+    <div class="marquee-track">
+      <span>تصميم مجاني</span><span class="sep">✦</span>
+      <span>ثلاثي الأبعاد</span><span class="sep">✦</span>
+      <span>بدون تسجيل</span><span class="sep">✦</span>
+      <span>تصدير فوري</span><span class="sep">✦</span>
+      <span>ملابس مخصصة</span><span class="sep">✦</span>
+      <span>قوالب احترافية</span><span class="sep">✦</span>
+      <span>تصميم مجاني</span><span class="sep">✦</span>
+      <span>ثلاثي الأبعاد</span><span class="sep">✦</span>
+      <span>بدون تسجيل</span><span class="sep">✦</span>
+      <span>تصدير فوري</span><span class="sep">✦</span>
+      <span>ملابس مخصصة</span><span class="sep">✦</span>
+      <span>قوالب احترافية</span><span class="sep">✦</span>
+    </div>
+  </div>
+
+  <!-- ========== FEATURES ========== -->
+  <section id="features" class="features section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">لماذا MyBrand؟</span>
+        <h2>أدوات احترافية.<br /><span class="gradient-text">مجانية تمامًا.</span></h2>
+        <p>كل ما تحتاجه لإنشاء علامتك التجارية الخاصة بالملابس في مكان واحد.</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card" data-delay="0">
+          <div class="feature-icon">🎨</div>
+          <h3>محرر ثلاثي الأبعاد</h3>
+          <p>شاهد تصميمك على نماذج واقعية ثلاثية الأبعاد قابلة للتدوير بزاوية 360°.</p>
+        </div>
+        <div class="feature-card" data-delay="100">
+          <div class="feature-icon">🖼️</div>
+          <h3>رفع شعارك</h3>
+          <p>أضف شعارك أو طباعتك المخصصة على أي منطقة من الملبس بدقة عالية.</p>
+        </div>
+        <div class="feature-card" data-delay="200">
+          <div class="feature-icon">🌈</div>
+          <h3>200+ لون</h3>
+          <p>اختر من مئات الألوان والتدرجات لتخصيص كل جزء من تصميمك.</p>
+        </div>
+        <div class="feature-card" data-delay="300">
+          <div class="feature-icon">📦</div>
+          <h3>تصدير PNG/SVG</h3>
+          <p>صدّر تصميمك النهائي بجودة عالية جاهز للطباعة أو المشاركة.</p>
+        </div>
+        <div class="feature-card" data-delay="400">
+          <div class="feature-icon">📱</div>
+          <h3>متوافق مع الجوال</h3>
+          <p>يعمل بسلاسة على الهاتف والتابلت والكمبيوتر — بدون تحميل.</p>
+        </div>
+        <div class="feature-card" data-delay="500">
+          <div class="feature-icon">🤝</div>
+          <h3>تصميم جماعي</h3>
+          <p>شارك رابط تصميمك مع فريقك للتحرير المشترك في الوقت الفعلي.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== INTERACTIVE DESIGNER ========== -->
+  <section id="designer" class="designer-section section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">المصمم التفاعلي</span>
+        <h2>صمّم الآن <span class="gradient-text">بنقرة واحدة</span></h2>
+      </div>
+      <div class="designer-app">
+        <!-- Sidebar Tools -->
+        <aside class="tool-sidebar">
+          <div class="tool-group">
+            <span class="tool-group-label">نوع الملبس</span>
+            <div class="clothes-types">
+              <button class="cloth-btn active" data-type="tshirt" title="تيشرت">👕</button>
+              <button class="cloth-btn" data-type="hoodie" title="هودي">🧥</button>
+              <button class="cloth-btn" data-type="polo" title="بولو">👔</button>
+              <button class="cloth-btn" data-type="cap" title="قبعة">🧢</button>
+            </div>
+          </div>
+          <div class="tool-group">
+            <span class="tool-group-label">لون القطعة</span>
+            <div class="full-color-grid">
+              <button class="fc-btn" style="background:#FFFFFF; border:1px solid #ddd" data-c="#FFFFFF"></button>
+              <button class="fc-btn active" style="background:#6C63FF" data-c="#6C63FF"></button>
+              <button class="fc-btn" style="background:#FF6B6B" data-c="#FF6B6B"></button>
+              <button class="fc-btn" style="background:#FFD93D" data-c="#FFD93D"></button>
+              <button class="fc-btn" style="background:#43E97B" data-c="#43E97B"></button>
+              <button class="fc-btn" style="background:#0A0A0A" data-c="#0A0A0A"></button>
+              <button class="fc-btn" style="background:#2196F3" data-c="#2196F3"></button>
+              <button class="fc-btn" style="background:#FF9800" data-c="#FF9800"></button>
+              <button class="fc-btn" style="background:#E91E63" data-c="#E91E63"></button>
+              <button class="fc-btn" style="background:#00BCD4" data-c="#00BCD4"></button>
+              <button class="fc-btn" style="background:#795548" data-c="#795548"></button>
+              <button class="fc-btn" style="background:#607D8B" data-c="#607D8B"></button>
+            </div>
+            <input type="color" id="customColor" value="#6C63FF" title="لون مخصص" />
+          </div>
+          <div class="tool-group">
+            <span class="tool-group-label">نص التصميم</span>
+            <input type="text" id="brandText" placeholder="اكتب اسم علامتك…" maxlength="20" />
+            <select id="fontStyle">
+              <option value="Cairo">Cairo</option>
+              <option value="Space Mono">Space Mono</option>
+              <option value="serif">Serif</option>
+            </select>
+          </div>
+          <div class="tool-group">
+            <span class="tool-group-label">لون النص</span>
+            <div class="text-colors">
+              <button class="tc-btn active" data-tc="#FFFFFF" style="background:#FFFFFF;border:1px solid #999"></button>
+              <button class="tc-btn" data-tc="#0A0A0A" style="background:#0A0A0A"></button>
+              <button class="tc-btn" data-tc="#FFD93D" style="background:#FFD93D"></button>
+              <button class="tc-btn" data-tc="#FF6B6B" style="background:#FF6B6B"></button>
+            </div>
+          </div>
+          <button class="btn-primary btn-export ripple" id="exportBtn">
+            ⬇ تصدير PNG
+          </button>
+        </aside>
+
+        <!-- Canvas Preview -->
+        <div class="designer-canvas" id="designerCanvas">
+          <div class="canvas-label">معاينة التصميم</div>
+          <div class="rotating-hint">🔄 قابل للتدوير</div>
+          <div class="garment-preview" id="garmentPreview">
+            <canvas id="previewCanvas" width="400" height="450"></canvas>
+          </div>
+          <div class="view-controls">
+            <button class="view-btn active" data-view="front">أمام</button>
+            <button class="view-btn" data-view="back">خلف</button>
+            <button class="view-btn" data-view="left">يسار</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== GALLERY ========== -->
+  <section id="gallery" class="gallery-section section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">المعرض</span>
+        <h2>أعمال <span class="gradient-text">ملهمة</span></h2>
+        <p>تصاميم أنشأها مجتمع MyBrand حول العالم</p>
+      </div>
+      <div class="gallery-filter">
+        <button class="gf-btn active" data-filter="all">الكل</button>
+        <button class="gf-btn" data-filter="tshirt">تيشرت</button>
+        <button class="gf-btn" data-filter="hoodie">هودي</button>
+        <button class="gf-btn" data-filter="polo">بولو</button>
+      </div>
+      <div class="gallery-grid" id="galleryGrid">
+        <!-- Generated by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== HOW IT WORKS ========== -->
+  <section id="how" class="how-section section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">كيف تعمل؟</span>
+        <h2>ثلاث خطوات <span class="gradient-text">فقط</span></h2>
+      </div>
+      <div class="steps-row">
+        <div class="step-card">
+          <div class="step-num">01</div>
+          <div class="step-icon">🎯</div>
+          <h3>اختر القالب</h3>
+          <p>اختر نوع الملبس الذي تريد تصميمه من مكتبتنا الضخمة.</p>
+        </div>
+        <div class="step-arrow">→</div>
+        <div class="step-card">
+          <div class="step-num">02</div>
+          <div class="step-icon">✏️</div>
+          <h3>خصّص التصميم</h3>
+          <p>أضف ألوانك، شعارك، ونصوصك بأدوات المصمم التفاعلي.</p>
+        </div>
+        <div class="step-arrow">→</div>
+        <div class="step-card">
+          <div class="step-num">03</div>
+          <div class="step-icon">🚀</div>
+          <h3>صدّر وانشر</h3>
+          <p>صدّر تصميمك بجودة عالية وشاركه مع العالم فورًا.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PRICING ========== -->
+  <section id="pricing" class="pricing-section section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">الأسعار</span>
+        <h2>مجاني للأبد. <span class="gradient-text">جدًا.</span></h2>
+        <p>لا رسوم خفية، لا بطاقة ائتمان، لا مفاجآت.</p>
+      </div>
+      <div class="pricing-grid">
+        <div class="price-card">
+          <div class="price-badge">الأكثر شعبية</div>
+          <h3>المجاني</h3>
+          <div class="price-amount">$0<span>/دائمًا</span></div>
+          <ul class="price-features">
+            <li>✅ مصمم ثلاثي الأبعاد كامل</li>
+            <li>✅ 200+ لون</li>
+            <li>✅ رفع الشعارات</li>
+            <li>✅ تصدير PNG عالي الدقة</li>
+            <li>✅ 50 تصميم محفوظ</li>
+            <li>✅ مشاركة التصاميم</li>
+          </ul>
+          <a href="#designer" class="btn-primary btn-lg ripple">ابدأ مجانًا</a>
+        </div>
+        <div class="price-card price-pro">
+          <h3>Pro</h3>
+          <div class="price-amount">$9<span>/شهريًا</span></div>
+          <ul class="price-features">
+            <li>✅ كل مميزات المجاني</li>
+            <li>✅ تصاميم غير محدودة</li>
+            <li>✅ تصدير SVG + PDF</li>
+            <li>✅ تصميم جماعي</li>
+            <li>✅ أولوية الدعم</li>
+            <li>✅ إزالة العلامة المائية</li>
+          </ul>
+          <a href="#" class="btn-ghost btn-lg">جرّب 14 يومًا</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section id="contact" class="contact-section section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">تواصل معنا</span>
+        <h2>هل لديك <span class="gradient-text">سؤال؟</span></h2>
+      </div>
+      <form class="contact-form" id="contactForm">
+        <div class="form-row">
+          <div class="form-group">
+            <label>الاسم</label>
+            <input type="text" placeholder="اسمك الكريم" required />
+          </div>
+          <div class="form-group">
+            <label>البريد الإلكتروني</label>
+            <input type="email" placeholder="email@example.com" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label>الرسالة</label>
+          <textarea rows="5" placeholder="اكتب رسالتك هنا…" required></textarea>
+        </div>
+        <button type="submit" class="btn-primary btn-lg ripple">إرسال الرسالة ✉️</button>
+        <div class="form-success" id="formSuccess">✅ تم الإرسال بنجاح! سنرد عليك قريبًا.</div>
+      </form>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="logo-icon">MB</span>
+          <span class="logo-text">MyBrand</span>
+          <p>منصة تصميم الملابس ثلاثية الأبعاد — مجانية للجميع.</p>
+        </div>
+        <div class="footer-links">
+          <div class="fl-col">
+            <span class="fl-title">الموقع</span>
+            <a href="#features">المميزات</a>
+            <a href="#designer">المصمم</a>
+            <a href="#gallery">المعرض</a>
+            <a href="#pricing">الأسعار</a>
+          </div>
+          <div class="fl-col">
+            <span class="fl-title">الدعم</span>
+            <a href="#">مركز المساعدة</a>
+            <a href="#">الشروط والأحكام</a>
+            <a href="#">سياسة الخصوصية</a>
+            <a href="#contact">اتصل بنا</a>
+          </div>
+          <div class="fl-col">
+            <span class="fl-title">تابعنا</span>
+            <a href="#">Twitter / X</a>
+            <a href="#">Instagram</a>
+            <a href="#">YouTube</a>
+            <a href="#">TikTok</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 MyBrand. جميع الحقوق محفوظة.</p>
+        <p>صُنع بـ ❤️ للمصممين العرب</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-top" id="backTop" aria-label="العودة للأعلى">↑</button>
+
+  <script src="app.js"></script>
+</body>
+</html>
